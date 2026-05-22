@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DebClaw | Empowering Sanitation Workers</title>
+    <style>
+        :root {
+            --primary-color: #d32f2f;
+            --secondary-color: #ff9800;
+            --text-dark: #333;
+            --text-light: #fff;
+            --bg-light: #f4f4f9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--text-light);
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        nav {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        nav a {
+            color: var(--text-dark);
+            text-decoration: none;
+            margin: 0 1.5rem;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        section {
+            padding: 4rem 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            text-align: center;
+            border-bottom: 3px solid var(--secondary-color);
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+
+        .center-heading {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .problem-stats {
+            display: flex;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .stat-card {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            flex: 1;
+            text-align: center;
+            border-top: 4px solid var(--primary-color);
+        }
+
+        .stat-card h3 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-item {
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-left: 4px solid var(--secondary-color);
+        }
+
+        .team-section {
+            background: #fff;
+            padding: 3rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-top: 2rem;
+        }
+
+        footer {
+            background: var(--text-dark);
+            color: var(--text-light);
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        .citation {
+            font-size: 0.85em;
+            color: #666;
+            vertical-align: super;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>DebClaw</h1>
+        <p>An extendable, adjustable-hand fork for sanitation workers in rural areas, allowing them to safely and efficiently separate plastic waste.</p>
+    </header>
+
+    <nav>
+        <a href="#problem">The Problem</a>
+        <a href="#solution">Our Solution</a>
+        <a href="#impact">The Impact</a>
+        <a href="#about">About Us</a>
+    </nav>
+
+    <section id="problem">
+        <div class="center-heading">
+            <h2>The Challenge</h2>
+        </div>
+        <p>Traditional waste segregation is labor-intensive and time-consuming. The work involves bending and handling garbage by hand. Safety equipment like gloves and coats is often not enough, increasing the risk of disease.</p>
+        
+        <div class="problem-stats">
+            <div class="stat-card">
+                <h3>79%</h3>
+                <p>Of Mumbai waste pickers report Musculoskeletal Disorders (MSDs) yearly.</p>
+            </div>
+            <div class="stat-card">
+                <h3>85%</h3>
+                <p>Of these sanitation workers noted severe knee pain due to the constant physical strain.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="solution" style="background-color: #fff;">
+        <div class="center-heading">
+            <h2>The DebClaw Solution</h2>
+        </div>
+        <p style="text-align: center; margin-bottom: 2rem;">We design and fabricate the DebClaw for sanitation workers who involved in the waste segregation. It is the only purpose-built waste segregation tool for rural sanitation workers with human hand-mimicking dual-mode claw.</p>
+        
+        <div class="features-grid">
+            <div class="feature-item">
+                <h3>Ergonomic Design</h3>
+                <p>An extendable fork with adjustable length, lightweight aluminum body, and finger like grip(claw) movement.</p>
+            </div>
+            <div class="feature-item">
+                <h3>Zero Contact</h3>
+                <p>Zero direct hand contact, mechanical-electrical hybrid, field ready, low skill required.</p>
+            </div>
+            <div class="feature-item">
+                <h3>Advanced Control</h3>
+                <p>Telescopic length adjustment, Dual Mode Claw (scraper and gripper), servo motor actuation(optional).</p>
+            </div>
+            <div class="feature-item">
+                <h3>Fabrication & Tech</h3>
+                <p>SOLIDWORKS-for design. ANSYS- for analysis. 3D Printing- fabricating certain parts from plastics for weight and cost reduction.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="impact">
+        <div class="center-heading">
+            <h2>Social & Health Impact</h2>
+        </div>
+        <ul>
+            <li style="margin-bottom: 1rem;"><strong>Health Security:</strong> Contactless method of waste segregation reduces the risk of contagious diseases.</li>
+            <li style="margin-bottom: 1rem;"><strong>Efficiency:</strong> Less processing time. Human error is reduced.</li>
+            <li style="margin-bottom: 1rem;"><strong>Environmental:</strong> Garbage disposal is done time to time. Environmental pollution is reduced.</li>
+        </ul>
+    </section>
+
+    <section id="about">
+        <div class="team-section">
+            <h2>About The Team</h2>
+            <p>We are a dedicated group of 3rd-year Mechanical Engineering students. Driven by an interest in sustainable engineering solutions and manual labor safety tools, we set out to build a mechanism that genuinely protects rural Thooimai Paniyalargal.</p>
+            <br>
+            <p>Our commitment to rigorous design is backed by advanced SOLIDWORKS and Ansys simulations, targeting a >15% improvement in waste sorting efficiency. We are proud that our prototype and business model recently earned us a spot among the Top 500 shortlisted teams at Niral Thiruvizha 3.0.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 DebClaw Project. Designed for sustainability, built for safety.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
